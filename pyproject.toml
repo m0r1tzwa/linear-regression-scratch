@@ -1,0 +1,20 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "linear-regression"
+version = "0.1.0"
+description = "Didactic implementation of Linear Regression"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "numpy>=2.2.6",
+    "pandas>=2.3.3",
+    "pytest>=9.0.2",
+    "streamlit>=1.53.1",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
