@@ -4,7 +4,7 @@ A didactic, modular implementation of Linear Regression in pure Python & NumPy. 
 
 ## Features
 
-* **Modular Engine:** Clean separation of `Model`, `Optimizer` (Gradient Descent), `Loss` (MSE + L2 Reg), and `Solver` (Normal Equation).
+* **Modular Engine:** Clean separation of `Model`, `Optimizer` (Gradient Descent), `Loss` , and `Solver` (Normal Equation).
 * **Interactive Dashboard:** Streamlit app to visualize convergence, decision boundaries, and hyperparameter effects in real-time.
 
 ## Installation & Usage
